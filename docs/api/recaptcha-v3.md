@@ -1,5 +1,21 @@
 # RecaptchaV3
 
+## 请求信息
+
+| 项目 | 值 |
+|------|-----|
+| 请求地址 | `https://api.fastcaptcha.net/v1/solve` |
+| 请求方式 | `POST` |
+| Content-Type | `application/json` |
+
+## 请求头
+
+```http
+POST /v1/solve HTTP/1.1
+Host: api.fastcaptcha.net
+Content-Type: application/json
+```
+
 ## 请求示例
 
 ```json

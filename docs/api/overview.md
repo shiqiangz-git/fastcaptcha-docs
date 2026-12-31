@@ -13,7 +13,8 @@
 | [RecaptchaV2](/api/recaptcha-v2) | ✅ 可用 | 0.007 元/次 | Google reCAPTCHA v2 |
 | [RecaptchaV3](/api/recaptcha-v3) | ✅ 可用 | 0.02 元/次 | Google reCAPTCHA v3 |
 | [Turnstile](/api/turnstile) | ✅ 可用 | 0.01 元/次 | Cloudflare Turnstile |
-| [PopularCaptcha](/api/popular-captcha) | ✅ 可用 | 0.035 元/次 | 通用图形验证码 |
+| [NCAuth](/api/ncauth) | ✅ 可用 | 0.01 元/次 | NCAuth 验证码 |
+| [PopularCaptcha](/api/popular-captcha) | 🔴 暂停服务 | 0.035 元/次 | 通用图形验证码 |
 
 ## 接口地址
 

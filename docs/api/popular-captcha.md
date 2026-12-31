@@ -1,6 +1,8 @@
 # PopularCaptcha
 
-## 请求示例
+::: warning 暂停服务
+PopularCaptcha 目前暂停服务，请暂时勿使用此类型。恢复时间待定，如有需求请联系 Telegram [@fastcaptc](https://t.me/fastcaptc)。
+:::
 
 ```json
 {

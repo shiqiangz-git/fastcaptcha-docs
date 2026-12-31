@@ -25,8 +25,9 @@ const sharedSidebar = (lang) => {
       { text: t.types, items: [
         { text: 'RecaptchaV2 ✅', link: `${p}/api/recaptcha-v2` },
         { text: 'RecaptchaV3 ✅', link: `${p}/api/recaptcha-v3` },
-        { text: 'Turnstile ✅',   link: `${p}/api/turnstile` },
-        { text: 'PopularCaptcha ✅', link: `${p}/api/popular-captcha` },
+        { text: 'Turnstile ✅',      link: `${p}/api/turnstile` },
+        { text: 'NCAuth ✅',         link: `${p}/api/ncauth` },
+        { text: 'PopularCaptcha 🔴', link: `${p}/api/popular-captcha` },
       ]},
       { text: t.ref, items: [
         { text: t.errors, link: `${p}/api/errors` },
