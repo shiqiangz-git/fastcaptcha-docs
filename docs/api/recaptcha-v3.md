@@ -12,7 +12,6 @@
 
 ```http
 POST /v1/solve HTTP/1.1
-Host: api.fastcaptcha.net
 Content-Type: application/json
 ```
 
