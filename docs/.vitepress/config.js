@@ -39,7 +39,7 @@ const sharedSidebar = (lang) => {
 export default defineConfig({
   title: 'FastCaptcha',
   description: 'Industrial-grade captcha solving API',
-  base: '/fastcaptcha-docs/',
+  base: '/',
 
   locales: {
     root: {
